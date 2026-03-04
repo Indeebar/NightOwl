@@ -1,0 +1,252 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 320px;
+    background-color: #0d0d0f;
+    color: #fff;
+    font-family: 'Syne', sans-serif;
+    overflow-x: hidden;
+}
+
+.header {
+    padding: 16px;
+    background: #151518;
+    border-bottom: 1px solid #2a2a30;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #f5a623;
+}
+
+.tabs {
+    display: flex;
+    background: #151518;
+    border-bottom: 1px solid #2a2a30;
+}
+
+.tab-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    color: #888;
+    padding: 10px 0;
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.tab-btn:hover {
+    color: #ccc;
+}
+
+.tab-btn.active {
+    color: #f5a623;
+    border-bottom-color: #f5a623;
+}
+
+.tab-content {
+    display: none;
+    padding: 16px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* SCAN TAB */
+.scanned-text {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: #1a1a20;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #2a2a30;
+}
+
+.stat-card .icon {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.stat-card .count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.stat-card .label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #888;
+}
+
+.must-apply .count {
+    color: #f5a623;
+}
+
+.good-fit .count {
+    color: #4ade80;
+}
+
+.suspicious .count {
+    color: #fb923c;
+}
+
+.skip .count {
+    color: #9ca3af;
+}
+
+.primary-btn,
+.save-btn {
+    width: 100%;
+    background: #f5a623;
+    color: #0d0d0f;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.primary-btn:hover,
+.save-btn:hover {
+    background: #e0961f;
+}
+
+.hint {
+    text-align: center;
+    font-size: 11px;
+    color: #666;
+    margin-top: 8px;
+}
+
+/* FORMS */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #ccc;
+}
+
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+    width: 100%;
+    background: #1a1a20;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #f5a623;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.mono {
+    font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* UPLOAD ZONE */
+.upload-zone {
+    border: 2px dashed #444;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+    cursor: pointer;
+    background: #151518;
+    transition: all 0.2s;
+}
+
+.upload-zone:hover,
+.upload-zone.dragover {
+    border-color: #f5a623;
+    background: #1a1a20;
+}
+
+.file-name {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #4ade80;
+    text-align: center;
+    word-break: break-all;
+}
+
+.small-note {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+/* TOAST */
+.toast {
+    position: fixed;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4ade80;
+    color: #0d0d0f;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 12px;
+    transition: bottom 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1000;
+}
+
+.toast.show {
+    bottom: 20px;
+}
+
+.message {
+    text-align: center;
+    font-size: 12px;
+    color: #fb923c;
+    margin-top: 12px;
+    font-weight: 600;
+}

@@ -1,0 +1,76 @@
+/* Add these styles to content/content.css */
+.nightowl-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    z-index: 100;
+    cursor: default;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nightowl-badge.tg-must {
+    background: #f5a623;
+    color: #0d0d0f;
+}
+
+.nightowl-badge.tg-good {
+    background: #064e3b;
+    color: #4ade80;
+    border: 1px solid #4ade80;
+}
+
+.nightowl-badge.tg-sus {
+    background: #7c2d12;
+    color: #fb923c;
+}
+
+.nightowl-badge.tg-skip {
+    background: #1f2937;
+    color: #9ca3af;
+}
+
+.score-pill {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 2px 6px;
+    border-radius: 12px;
+    font-size: 10px;
+}
+
+.nightowl-tooltip {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 8px;
+    background: #1a1a20;
+    color: #fff;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    width: max-content;
+    max-width: 250px;
+    white-space: normal;
+    font-size: 11px;
+    font-weight: 400;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    line-height: 1.4;
+    z-index: 101;
+}
+
+.rt-good {
+    color: #4ade80;
+    margin-bottom: 2px;
+}
+
+.rt-bad {
+    color: #f87171;
+    margin-bottom: 2px;
+}

@@ -1,0 +1,8 @@
+config.js
+.env
+*.env
+secrets.js
+*.crx
+*.pem
+*.zip
+.DS_Store
